@@ -1,6 +1,6 @@
 # household-cash
 Downloads for the Household cash app (Android 8 or newer).
 
-[Download the app, version 1.45](https://raw.githubusercontent.com/fireproof1985/household-cash/main/household-cash-1.45.apk)
+[Download the app, version 1.46](https://raw.githubusercontent.com/fireproof1985/household-cash/main/household-cash-1.46.apk)
 
 The app updates itself from here when you open it. You can also tap the version number at the bottom of the app.
